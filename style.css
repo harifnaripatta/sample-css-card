@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Margarine&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+:root {
+  font-size: 10px;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  padding: 4rem;
+  text-align: center;
+  background-color: #cfdee2;
+}
+header {
+  margin-bottom: 2rem;
+}
+header div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+}
+header div i {
+  color: darkblue;
+}
+header p {
+  font-size: 2rem;
+  color: #947f7f;
+  margin-bottom: 4rem;
+  width: 40rem;
+  margin: 0 auto;
+}
+main {
+  margin: 7rem 0;
+}
+main .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+main .cards .card {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  background-color: #f4ebeb;
+  padding: 3rem 2rem;
+  border-radius: 1rem;
+}
+main .cards .card i {
+  font-size: 5rem;
+}
+main .cards .card h3 {
+  font-size: 2.2rem;
+  text-transform: uppercase;
+}
+main .cards .card p {
+  font-size: 1.3rem;
+  color: #888080;
+  line-height: 2.2rem;
+}
+main .cards .card a {
+  font-size: 1rem;
+  color: #fff;
+  background-color: #000;
+  padding: 1rem 4rem;
+  text-decoration: none;
+  border-radius: 2rem;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+footer p {
+  font-size: 1.5rem;
+}
+.fa-youtube {
+  color: red;
+}
+.fa-github {
+  color: #171616;
+}
+.fa-calculator {
+  color: #d7d702;
+}
+.fa-microscope {
+  color: green;
+}
+.fa-book-open {
+  color: #f123a6;
+}
+.fa-clock {
+  color: brown;
+}
+.fa-code {
+  color: #0097ca;
+}
+.fa-palette {
+  color: #ff0059;
+}
